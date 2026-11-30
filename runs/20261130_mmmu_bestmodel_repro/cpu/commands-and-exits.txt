@@ -1,0 +1,8 @@
+direct-comparisons	exit=0	Direct comparisons in direct-comparisons.log
+historical_nowait	exit=0	node ../nowait/reproduce_b0.cjs
+mixed	exit=0	python3 code/MMDL-official-vllm/rescore_mc_rules.py --original-judgments results/validation900_cot8192_guard_full_judge/judgments.jsonl --retries results/validation900_mc_rejudge_v1/retries.jsonl --dry-run
+mixed_materialized	exit=0	python3 code/MMDL-official-vllm/rescore_mc_rules.py --original-judgments results/validation900_cot8192_guard_full_judge/judgments.jsonl --retries results/validation900_mc_rejudge_v1/retries.jsonl --output-dir /home/gpu/projects/mmdl-bestmodel-verify/output/cpu/mixed-replay
+parser_replay	exit=0	python3 -B replay.py --limit 0 --output-dir results/mc46_replay
+parser_tests	exit=0	python3 -B -m unittest discover -s tests -p test_\*.py -v
+reference	exit=0	python3 experiments/nowait/verify_reference.py
+totals	exit=0	node experiments/nowait/verify_baseline_totals.cjs

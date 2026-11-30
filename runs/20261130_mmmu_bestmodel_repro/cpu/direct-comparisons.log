@@ -1,0 +1,14 @@
+team/results/validation900_rules_v1/judgments.jsonl 900 f1ff9fb18fb2949f1e64dd53df5d2a8b37d38e21258aaf2b9a70d2bb8dff0fba
+output/cpu/mixed-replay/judgments.jsonl 900 0298a67875826f1a73e00bcbad9b7bbbe5b4b9768a378b674abf7df036889b23
+correct 0 []
+prediction 0 []
+gold 0 []
+parse_success 0 []
+Full object differences 0
+Differing fields Counter()
+replay/experiments/parser_v2/results/mc46_replay/judgments.jsonl 900 1accd10e79f2465b9ee37962c9878e0dc2c6b630d332df0de2feb299e5cd5fbd
+replay/experiments/parser_v2/results/verified_parser_v2/judgments.jsonl 900 1accd10e79f2465b9ee37962c9878e0dc2c6b630d332df0de2feb299e5cd5fbd
+output/deployed/reference/nowait/generations.jsonl 40 1f762aa8a31b1c2af739cb804cc42e686a1cb7a67c6fc827cd879e1ee8cfea7f
+output/deployed/reference/nowait/judgments.jsonl 38 0c1216ed02634fe707a69da929d0d69cc17d6ee215763fecca5c253db69c800c
+Replayed Parser v2 remaining records match stored 40 and the reference follow-up target set
+Historical mixed B0 matched targets: 40 correct: 0 tokens: 327680

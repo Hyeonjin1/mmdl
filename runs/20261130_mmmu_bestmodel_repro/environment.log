@@ -1,0 +1,16 @@
+2026-11-30T18:38:24+09:00
+AIX-408-38
+82057cabadfa1c2b47ce6415fb6e4829ba5962e2
+cd93611d0ff05fd4e59ddf2a5046722f14afa506
+8734934b029a01879207052d34ded8ab9a970c70
+ancestor_exit=0
+Python 3.12.3
+v22.14.0
+name, uuid, driver_version, memory.total [MiB], memory.free [MiB]
+NVIDIA GeForce RTX 4090, GPU-9d3855de-cb07-4bc7-4223-1d0b8250647c, 595.99.02, 24564 MiB, 9020 MiB
+pid, process_name, used_gpu_memory [MiB]
+1337433, /usr/share/rustdesk/rustdesk, 424 MiB
+1341248, VLLM::EngineCore, 14610 MiB
+/home/gpu/projects/mmdl-nowait-resume/runtime /home/gpu/projects/mmdl-b0.UjOD9U false
+/home/gpu/projects/mmdl-bestmodel-verify /home/gpu/projects/mmdl-bestmodel-verify true
+

@@ -1,0 +1,11 @@
+B0 → Parser v2 input: [ 'validation_Electronics_2' ]
+Parser v2 input → output: [
+  'validation_Basic_Medical_Science_17',
+  'validation_Biology_3',
+  'validation_Design_27',
+  'validation_Psychology_21'
+]
+B0 / Parser v2 input / output: 563 564 568
+NoWait: 576/900 (64.00%)
+NoWait · 차단 목록 정제: 576/900 (64.00%)
+NoWait · 4,096토큰 답안 전환: 587/900 (65.22%)
