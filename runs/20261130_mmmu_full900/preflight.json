@@ -1,0 +1,65 @@
+{
+  "deploy_commit": "82057cabadfa1c2b47ce6415fb6e4829ba5962e2",
+  "parser_commit": "8734934b029a01879207052d34ded8ab9a970c70",
+  "gpu": "NVIDIA GeForce RTX 4090, 595.99.02, 24564 MiB, 23635 MiB",
+  "cuda": "12.8",
+  "environment": {
+    "torch": "2.9.0",
+    "vllm": "0.11.2",
+    "transformers": "4.57.1",
+    "qwen-vl-utils": "0.0.14",
+    "Pillow": "13.0.0"
+  },
+  "input": {
+    "dataset": "MMMU/MMMU",
+    "revision": "876ce5cb130f7f7e290ce4d9984357737d4db5cf",
+    "rows": 900,
+    "images": 982,
+    "manifest_sha256": "eed2e5d5327debaa7602eb67dbcd12cf7e68358c62f464a170bd196bcf420697",
+    "archived_manifest_sha256": "eed2e5d5327debaa7602eb67dbcd12cf7e68358c62f464a170bd196bcf420697",
+    "input_text_source": "historical B0 annotations on disagreements with pinned revision",
+    "reconciled_fields": 3,
+    "image_historical_equivalence": "requires archived manifest match",
+    "exact_match": true
+  },
+  "archived_settings": {
+    "seed": 3407,
+    "min_pixels": 1003520,
+    "max_pixels": 4014080,
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "repetition_penalty": 1.0,
+    "presence_penalty": 1.5,
+    "max_tokens": 8192
+  },
+  "archived_engine_args": {
+    "model": "/home/user/.cache/huggingface/hub/models--Qwen--Qwen3-VL-4B-Instruct/snapshots/ebb281ec70b05090aa6165b016eac8ec08e71b17",
+    "seed": 3407,
+    "tensor_parallel_size": 1,
+    "gpu_memory_utilization": 0.9,
+    "max_model_len": 49152,
+    "limit_mm_per_prompt": {
+      "image": 10
+    },
+    "trust_remote_code": true,
+    "max_num_seqs": 1,
+    "enforce_eager": true
+  },
+  "archived_prompt": {
+    "use_cot": true,
+    "cot_suffix": " If you are uncertain or the problem is too complex, make a reasoned guess based on the information provided. Avoid repeating steps indefinitely—provide your best guess even if unsure. Determine whether to think step by step based on the difficulty of the question, considering all relevant information before answering.",
+    "source": "https://github.com/QwenLM/Qwen3-VL/blob/96588727e44c78b25ba03ea03b8e12f7e64fd0da/evaluation/mmmu/run_mmmu.py"
+  },
+  "archived_environment": {
+    "pillow": "12.3.0",
+    "qwen-vl-utils": "0.0.14",
+    "torch": "2.9.0",
+    "transformers": "4.57.1",
+    "vllm": "0.11.2"
+  },
+  "deviations": [
+    "Pillow 13.0.0 vs historical B0 12.3.0",
+    "Container/model/export paths differ. Model revision unchanged."
+  ]
+}

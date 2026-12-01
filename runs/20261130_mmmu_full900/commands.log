@@ -1,0 +1,8 @@
+python /home/gpu/projects/mmdl-full900/team/code/MMDL-official-vllm/run_resumable_judge.py judge --limit 0 --judge-context 32768 --judge-model /home/gpu/projects/mmdl-b0.UjOD9U/hf/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218 --predictions /home/gpu/projects/mmdl-full900/output/b0/predictions.jsonl --output-dir /home/gpu/projects/mmdl-full900/output/b0-judge
+python /home/gpu/projects/mmdl-full900/team/code/MMDL-official-vllm/rejudge_resumable.py --judgments /home/gpu/projects/mmdl-full900/output/b0-judge/judgments.jsonl --output-dir /home/gpu/projects/mmdl-full900/output/mc-retry --judge-model /home/gpu/projects/mmdl-b0.UjOD9U/hf/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218 --resume
+python /home/gpu/projects/mmdl-full900/team/code/MMDL-official-vllm/rescore_mc_rules.py --original-judgments /home/gpu/projects/mmdl-full900/output/b0-judge/judgments.jsonl --retries /home/gpu/projects/mmdl-full900/output/mc-retry/retries.jsonl --output-dir /home/gpu/projects/mmdl-full900/output/mixed
+python /home/gpu/projects/mmdl-full900/score_new.py
+python /home/gpu/projects/mmdl-full900/followup900.py smoke
+python /home/gpu/projects/mmdl-full900/followup900.py generate
+python /home/gpu/projects/mmdl-full900/followup900.py judge
+python /home/gpu/projects/mmdl-full900/followup900.py merge

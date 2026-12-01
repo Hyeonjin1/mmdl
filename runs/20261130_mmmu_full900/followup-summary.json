@@ -1,0 +1,36 @@
+{
+  "expected": 40,
+  "generated": 40,
+  "scored": 39,
+  "correct": 18,
+  "correct_ids": [
+    "validation_Architecture_and_Engineering_9",
+    "validation_Architecture_and_Engineering_26",
+    "validation_Electronics_7",
+    "validation_Electronics_14",
+    "validation_Energy_and_Power_8",
+    "validation_Energy_and_Power_9",
+    "validation_Energy_and_Power_12",
+    "validation_Energy_and_Power_13",
+    "validation_Energy_and_Power_17",
+    "validation_Energy_and_Power_22",
+    "validation_Marketing_23",
+    "validation_Materials_5",
+    "validation_Materials_9",
+    "validation_Materials_20",
+    "validation_Materials_22",
+    "validation_Math_16",
+    "validation_Music_25",
+    "validation_Physics_18"
+  ],
+  "pending": [
+    "validation_Architecture_and_Engineering_22"
+  ],
+  "old_b0_tokens": 327680,
+  "output_tokens": 145512,
+  "switched": 32,
+  "second_prompt_tokens": 172072,
+  "first_generated_tokens": 145317,
+  "answer_generated_tokens": 195,
+  "reduction_fraction": 0.5559326171875
+}
